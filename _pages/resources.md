@@ -23,7 +23,7 @@ RENAME TO ABOUT
 
 I'm Andrea Reid-Kelly, founder of SEND Ark. I've spent over 30 years working in education, across mainstream schools, specialist provision, and local authority advisory services, as a teacher, adviser, and trainer.
 
-My experience spans SEND, behaviour support, and speech, language and communication development. I've worked alongside school leaders, SENCos, staff, families, and other professionals, supporting children and young people with a wide range of needs.
+My experience spans SEND, behaviour support, and speech, language and communication development. I've worked alongside school leaders, SENCOs, staff, families, and other professionals, supporting children and young people with a wide range of needs. I bring this experience to my work with education and children's care settings, helping staff understand individual needs and develop practical approaches to support them.
 
 ### How I Work
 
@@ -34,8 +34,8 @@ I take time to understand your setting, the children and young people you suppor
 Whether I'm providing consultancy, training, or mentoring, my focus is on strengthening provision and building staff confidence and capacity so that positive changes can be sustained.
 
 ### Qualifications & Professional Experience
-Master of Education (Autism and Education), University of Birmingham
-Bachelor of Education, Liverpool Hope University
+Master of Education (MEd), Autism and Education, University of Birmingham
+Bachelor of Education, (BEd) Liverpool Hope UniversityLiverpool Hope University (formerly Liverpool Hope University College)
 Accredited Elklan Tutor
 Team Teach Engaged Trainer
 Makaton Level 4

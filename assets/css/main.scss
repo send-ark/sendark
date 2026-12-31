@@ -23,13 +23,27 @@
 /* Mobile portrait only: Move author profile below main content */
 @media (max-width: 1023px) {
   #main {
-    display: flex;
-    flex-direction: column-reverse;
+    display: flex !important;
+    flex-direction: column-reverse !important;
+  }
+
+  #main::before,
+  #main::after {
+    display: none !important;
   }
 
   .sidebar {
-    margin-top: 2em;
-    padding-top: 1.5em;
+    width: 100% !important;
+    margin-top: 2em !important;
+    padding-top: 1.5em !important;
     border-top: 1px solid #e9ecef;
+    opacity: 1 !important;
+  }
+
+  .page,
+  .archive {
+    width: 100% !important;
+    padding-right: 0 !important;
   }
 }
+

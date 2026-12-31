@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "SEND, Behaviour, & Communication Consultancy"
+title: "SEND, Behaviour & Communication Consultancy"
 author_profile: true
 excerpt: "Working with you to empower staff and strengthen provision"
 header:

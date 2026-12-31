@@ -19,3 +19,17 @@
   color: #00c4cc !important;
   width: 60% !important;
 }
+
+/* Mobile portrait only: Move author profile below main content */
+@media (max-width: 1023px) {
+  #main {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .sidebar {
+    margin-top: 2em;
+    padding-top: 1.5em;
+    border-top: 1px solid #e9ecef;
+  }
+}

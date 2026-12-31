@@ -35,10 +35,15 @@ Whether I'm providing consultancy, training, or mentoring, my focus is on streng
 
 ### Qualifications & Professional Experience
 Master of Education (MEd), Autism and Education, University of Birmingham
-Bachelor of Education, (BEd) Liverpool Hope UniversityLiverpool Hope University (formerly Liverpool Hope University College)
+
+Bachelor of Education, (BEd) Liverpool Hope University (formerly Liverpool Hope University College)
+
 Accredited Elklan Tutor
+
 Team Teach Engaged Trainer
+
 Makaton Level 4
+
 Member of the Society of Education Consultants
 
 Alongside my consultancy work, I've contributed to collaborative research with Durham and Loughborough Universities and serve as a trustee of the Noonan Syndrome Association UK.

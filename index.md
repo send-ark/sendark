@@ -8,20 +8,17 @@ header:
   overlay_filter: 0.5
 ---
 
-## Collaborative SEND, Behaviour & Communication Support
-Connecting specialist expertise with everyday practice, building staff confidence and sustainable capacity.
+Providing collaborative, relational support that connects specialist SEND, behaviour, and communication expertise with everyday practice, building staff confidence and capacity.
 
-Working alongside leaders, SENCOs, and staff across education and children's care settings, with support tailored to your priorities and the needs of children and young people.
+Working alongside leaders, SENCOs, teachers, teaching assistants, and other education and care staff across mainstream and specialist schools, alternative provision, multi-academy trusts, and children's care settings.
 
 ## How SEND Ark Can Support Your Setting
 
-Collaborative consultancy, specialist advice, and professional development, working alongside leaders and staff to strengthen provision and everyday practice.
+Specialist consultancy, practical support and professional development across three interconnected areas:
 
-- SEND Consultancy & Provision Reviews
-- SEND Leadership & SENCO Support
-- Positive Behaviour Support
-- Speech, Language & Communication Support
-- Staff Training & Professional Development
+SEND & Inclusion
+Behaviour Support
+Speech, Language & Communication
 
 [Explore SEND Ark Services]
 

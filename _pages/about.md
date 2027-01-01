@@ -20,21 +20,19 @@ toc: false
 
 ### About Andrea
 
-I established SEND Ark because I wanted to bring my experience in SEND, behaviour, and language and communication into collaborative work with schools and other settings, drawing on the existing strengths, knowledge, and experience of those supporting children and young people every day.
+I established SEND Ark to bring my experience in SEND, behaviour, and speech, language and communication into collaborative work with education and children's care settings, building on the existing knowledge and strengths of those supporting children and young people.
 
-My career spans over 30 years in education, working as a teacher, adviser, and trainer across mainstream and specialist primary and secondary schools, and local authority advisory services.
+My career spans over 30 years in education, working as a teacher, adviser and trainer across mainstream and specialist primary and secondary schools, and local authority advisory services.
 
-My experience spans SEND, behaviour support, and speech, language and communication development. I've worked alongside school leaders, SENCOs, staff, families, and other professionals supporting children and young people with a wide range of needs.
-
-I bring this experience to my work with education and children's care settings, working alongside staff to deepen understanding of individual needs and develop practical approaches that work in their setting.
+Throughout my career, I've worked alongside leaders, SENCOs, staff, families and other professionals to deepen understanding of individual needs and develop practical approaches that work in everyday settings.
 
 ### How I Work
 
 I believe the most effective support for children and young people comes from working together, drawing on the knowledge and experience of everyone involved.
 
-I take time to understand your setting, the children and young people you support, what's already working well and where challenges or barriers remain. From there, we can explore priorities and develop practical approaches together.
+I take time to understand your setting, the children and young people you support, what's already working well and where challenges remain. Together, we explore priorities and develop practical approaches that respond to your setting's needs.
 
-Whether I'm providing consultancy, training, coaching, or mentoring, my focus is on strengthening provision and building staff confidence and capacity, empowering them to make informed decisions, support children and young people effectively, and sustain positive changes.
+Whether providing consultancy, training, coaching or mentoring, my focus is on strengthening provision and building staff confidence and capacity to make informed decisions and sustain positive changes.
 
 ### Qualifications & Professional Experience
 Master of Education (MEd) Autism and Education      

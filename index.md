@@ -8,7 +8,7 @@ header:
   overlay_filter: 0.5
 ---
 
-Specialist consultancy connecting SEND, behaviour and communication expertise with everyday practice through collaborative, relational support that builds staff confidence and capacity.
+Specialist SEND, behaviour and communication consultancy, working collaboratively to strengthen everyday practice and build staff confidence and capacity.
 
 Working alongside leaders, SENCOs, teachers, teaching assistants, and care staff.
 

@@ -20,7 +20,7 @@ SEND Ark works with mainstream and specialist schools, alternative provision, mu
 Collaborative reviews to evaluate SEND provision, identify priorities and strengthen inclusive practice.
 
 ### SEND Leadership & SENCO Support
-Specialist advice, mentoring and practical support with SEND leadership, provision planning and statutory processes.
+Specialist advice, mentoring and practical support with SEND leadership and statutory processes.
 
 ### Positive Behaviour Support
 Co-produced relational, individualised approaches to understand needs and strengthen behaviour support.

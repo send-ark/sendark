@@ -1,7 +1,7 @@
 ---
-permalink: /resources/
-title: "Resources and Links"
-excerpt: "How much you charge for stuff"
+permalink: /about/
+title: "About me"
+excerpt: "About me"
 layouts_gallery:
   - url: /assets/images/mm-layout-splash.png
     image_path: /assets/images/mm-layout-splash.png
@@ -16,7 +16,6 @@ last_modified_at: 2021-01-03T10:15:22-04:00
 toc: false
 ---
 
-RENAME TO ABOUT
 ## Experienced SEND, Behaviour & Communication Consultancy
 
 ### About Andrea

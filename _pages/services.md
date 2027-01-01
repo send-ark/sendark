@@ -48,7 +48,7 @@ Support with Education, Health and Care needs assessment requests and annual rev
 Reviewing and strengthening funding applications to ensure they accurately evidence individual needs, required provision and the resources necessary to deliver appropriate support
 Co-developing SEND systems and processes alongside SENCOs to strengthen everyday practice
 
-### The focus: Strengthening leadership capacity, supporting informed decision-making and helping SENCOs manage complex responsibilities.
+### The focus: Strengthening leadership capacity, supporting informed decision-making, and helping SENCOs manage complex responsibilities.
 
 ## Positive Behaviour Support
 
@@ -67,7 +67,7 @@ Supporting consistent, positive approaches across teams
 
 ## Speech, Language & Communication Support
 
-Specialist consultancy and practical support to strengthen universal and targeted communication provision, tailored to your setting's priorities, existing practice and the individual needs of children and young people.
+Specialist consultancy and practical support to strengthen universal and targeted communication provision, tailored to your setting's priorities, existing practice, and the individual needs of children and young people.
 
 Support may include:
 
@@ -93,7 +93,7 @@ Speech, language and communication development
 Understanding and responding to complex or individual needs
 Developing consistent approaches across staff teams
 
-Training may be combined with consultation, coaching or follow-up support to help embed learning.
+Training may be combined with consultation, coaching, or follow-up support to help embed learning.
 
 ### Elklan Training
 
@@ -113,14 +113,13 @@ Andrea is also a Team Teach Engaged Trainer, delivering positive behaviour suppo
 
 Team Teach training is booked through Team Teach rather than SEND Ark.                 
 Tesimonial: “The course was excellent in its content, which was further enhanced and made so much more impactful by Andrea and her dynamic teaching/instruction.”
-
 Training participant, Team Teach course delivered by Andrea
 
 ## Find Out About Team Teach Training
 
 ## Building Confidence, Capacity & Empowerment
 
-Across all SEND Ark services, the emphasis is on working alongside staff to strengthen their existing expertise and develop approaches they can confidently use and sustain.
+Across all SEND Ark services, the emphasis is on working alongside staff to strengthen their existing expertise and develop approaches that they can confidently use and sustain.
 
 Confidence: Staff feel assured in their knowledge, professional judgement, and everyday practice
 Capacity: Staff and settings develop the skills, knowledge, and resources to respond effectively to individual needs
@@ -130,9 +129,9 @@ These are interconnected aims of SEND Ark's collaborative approach, supporting s
 
 ## What people say about SEND Ark
 
-"Andrea is a wonderful, inspiring trainer. Brilliant explanations underpinned by real-life experience and a knowledge of the classroom reality also." Primary School teacher
+"Andrea is a wonderful, inspiring trainer. Brilliant explanations underpinned by real-life experience and a knowledge of the classroom reality also." Primary school teacher
 
-“Andrea supported me to explore how I could scaffold complex history concepts and tasks for all learners, and specifically children with special educational needs. I really valued her support in guiding me to ensure that children ‘think’, so rather than giving ‘matching games’ she encouraged me to give non-answers as well. As a new-ish teacher I lacked confidence in this area and appreciated being able to discuss this with her.” Primary School Subject Leader
+“Andrea supported me to explore how I could scaffold complex history concepts and tasks for all learners, and specifically children with special educational needs. I really valued her support in guiding me to ensure that children ‘think’, so rather than giving ‘matching games’ she encouraged me to give non-answers as well. As a new-ish teacher, I lacked confidence in this area and appreciated being able to discuss this with her.” Primary school subject leader
 
 Let's Work Together
 

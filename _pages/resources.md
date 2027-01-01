@@ -55,8 +55,9 @@ Makaton Level 4
 
 Member of the Society of Education Consultants
 
-Alongside my consultancy work, I've contributed to collaborative research with Durham and Loughborough Universities and serve as a trustee of             
-the Noonan Syndrome Association UK.
+Alongside my consultancy work, I've contributed to                      
+collaborative research with Durham and Loughborough Universities                        
+and serve as a trustee of the Noonan Syndrome Association UK.
 
 ### Let's Work Together
 

@@ -8,7 +8,6 @@ header:
   overlay_filter: 0.5
 ---
 
-Specialist SEND, behaviour and communication consultancy.
 
 Supporting mainstream and specialist schools, alternative provisions, multi-academy trusts, and children’s care settings.
 

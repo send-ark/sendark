@@ -45,7 +45,7 @@ Bachelor of Education, (BEd) Liverpool Hope University (formerly Liverpool Hope 
 Accredited Elklan Tutor   
 (Speech, Language & Communication Training)
 
-Team Teach Engaged Trainer
+Team Teach Engaged Trainer  
 (Positive Behaviour Support & De-escalation Training)
 
 Makaton Level 4

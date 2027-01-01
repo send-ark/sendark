@@ -38,10 +38,10 @@ I take time to understand your setting, the children and young people you suppor
 Whether I'm providing consultancy, training, coaching, or mentoring, my focus is on strengthening provision and building staff confidence and capacity, empowering them to make informed decisions, support children and young people effectively, and sustain positive changes.
 
 ### Qualifications & Professional Experience
-Master of Education (MEd), 
+Master of Education (MEd),       
 Autism and Education, University of Birmingham
 
-Bachelor of Education, (BEd) 
+Bachelor of Education, (BEd)     
 Liverpool Hope University (formerly Liverpool Hope University College)
 
 Accredited Elklan Tutor   

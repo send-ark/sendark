@@ -134,7 +134,7 @@ These are interconnected aims of SEND Ark's collaborative approach, supporting s
 
 “Andrea supported me to explore how I could scaffold complex history concepts and tasks for all learners, and specifically children with special educational needs. I really valued her support in guiding me to ensure that children ‘think’, so rather than giving ‘matching games’ she encouraged me to give non-answers as well. As a new-ish teacher, I lacked confidence in this area and appreciated being able to discuss this with her.” Primary School Subject Leader
 
-Let's Work Together
+**Let's Work Together**
 
 Whether you're looking for focused support with a particular issue or longer-term collaborative work, I'd welcome the opportunity to discuss your priorities and how I could help.
 

@@ -57,4 +57,4 @@ a trustee of the Noonan Syndrome Association UK.
 
 Whether you're looking for support with a particular issue or longer-term collaborative work, I'd welcome the opportunity to discuss your setting's priorities and how SEND Ark could help.
 
-[Get in Touch]
+[Get in Touch] [admin@send-ark.co.uk]

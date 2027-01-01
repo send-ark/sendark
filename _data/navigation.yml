@@ -2,8 +2,8 @@
 main:
   - title: "Services"
     url: /services/
-  - title: "Resources"
-    url: /resources/
+  - title: "About"
+    url: /about/
   - title: "Blog"
     url: /blog/
   - title: "Testimonials"

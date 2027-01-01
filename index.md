@@ -32,7 +32,7 @@ Supporting staff to understand communication development and create communicatio
 Accredited Elklan training and tailored professional development in SEND, behaviour and communication.
 [Explore SEND Ark Services]
 
-##What people say about SEND Ark
+## What people say about SEND Ark
 
 "She engaged with leaders and TAs and helped us navigate difficult consultations with the local authority." MAT Executive Principal
 

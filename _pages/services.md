@@ -116,7 +116,7 @@ Team Teach training is booked through Team Teach rather than SEND Ark.
 Tesimonial: “The course was excellent in its content, which was further enhanced and made so much more impactful by Andrea and her dynamic teaching/instruction.”
 Training participant, Team Teach course delivered by Andrea
 
-## Find Out About Team Teach Training
+**Find Out About Team Teach Training**
 
 ## Building Confidence, Capacity & Empowerment
 

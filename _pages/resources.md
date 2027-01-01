@@ -42,7 +42,8 @@ Master of Education (MEd) Autism and Education
 University of Birmingham
 
 Bachelor of Education (BEd)     
-Liverpool Hope University (formerly Liverpool Hope University College)
+Liverpool Hope University     
+(formerly Liverpool Hope University College)
 
 Accredited Elklan Tutor   
 (Speech, Language & Communication Training)

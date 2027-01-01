@@ -31,4 +31,4 @@ Practical support and professional development across three interconnected areas
 
 ## Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.
 
-[Get in Touch]
+[Get in Touch] [admin@send-ark.co.uk]

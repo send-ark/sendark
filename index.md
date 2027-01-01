@@ -32,7 +32,12 @@ Supporting staff to understand communication development and create communicatio
 Accredited Elklan training and tailored professional development in SEND, behaviour and communication.
 [Explore SEND Ark Services]
 
+##What people say about SEND Ark
 
-Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.
+"She engaged with leaders and TAs and helped us navigate difficult consultations with the local authority." MAT Executive Principal
+
+“The students trusted her, felt safe around her, and most importantly felt listened to and understood.” Learning Support Assistant
+
+## Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.
 
 [Get in Touch]

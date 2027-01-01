@@ -21,13 +21,13 @@ RENAME TO ABOUT
 
 ### About Andrea
 
-I established SEND Ark to bring my experience in SEND, behaviour, and language and communication into collaborative work with schools and other settings.
+I established SEND Ark because I wanted to bring my experience in SEND, behaviour, and language and communication into collaborative work with schools and other settings, drawing on the existing strengths, knowledge, and experience of those supporting children and young people every day.
 
 My career spans over 30 years in education, working as a teacher, adviser, and trainer across mainstream and specialist primary and secondary schools, and local authority advisory services.
 
-My experience spans SEND, behaviour support, and speech, language and communication development. I've worked alongside school leaders, SENCos, staff, families, and other professionals, supporting children and young people with a wide range of needs.
+My experience spans SEND, behaviour support, and speech, language and communication development. I've worked alongside school leaders, SENCos, staff, families, and other professionals supporting children and young people with a wide range of needs.
 
-I bring this experience to my work with education and children's care settings, helping staff understand individual needs and develop practical approaches that work in their setting.
+I bring this experience to my work with education and children's care settings, working alongside staff to deepen understanding of individual needs and develop practical approaches that work in their setting.
 
 ### How I Work
 

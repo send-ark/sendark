@@ -12,7 +12,7 @@ Providing collaborative, relational, and flexible support that connects speciali
 
 Working alongside leaders, SENCOs, education and care staff, and specialist services.
 
-SEND Ark works with mainstream and specialist schools, alternative provision, multi-academy trusts, and children's care settings to provide support tailored to your priorities, existing expertise, and the needs of the children and young people you support. 
+SEND Ark works with mainstream and specialist schools, alternative provision, multi-academy trusts and children’s care settings, tailoring its approach to your priorities, existing expertise and the needs of the children and young people you support.
 
 ## How SEND Ark Can Support Your Setting
 

@@ -12,15 +12,15 @@ Providing collaborative, relational, and flexible support that connects speciali
 
 Working alongside leaders, SENCOs, education and care staff, and specialist services.
 
-SEND Ark works with mainstream and specialist schools, alternative provision, multi-academy trusts and children’s care settings, tailoring its approach to your priorities, existing expertise and the needs of the children and young people you support.
+SEND Ark works with mainstream and specialist schools, alternative provision, multi-academy trusts, and children’s care settings, tailoring its approach to your priorities, existing expertise, and the needs of the children and young people you support.
 
 ## How SEND Ark Can Support Your Setting
 
 ### SEND Consultancy & Provision Reviews
-Collaborative reviews to evaluate SEND provision, identify priorities and strengthen inclusive practice.
+Collaborative reviews to evaluate SEND provision, identify priorities, and strengthen inclusive practice.
 
 ### SEND Leadership & SENCO Support
-Specialist advice, mentoring and practical support with SEND leadership and statutory processes.
+Specialist advice, mentoring, and practical support with SEND leadership and statutory processes.
 
 ### Positive Behaviour Support
 Co-produced relational approaches to understand needs and strengthen behaviour support.
@@ -29,7 +29,7 @@ Co-produced relational approaches to understand needs and strengthen behaviour s
 Supporting staff to understand communication development and create communication-supportive environments.
 
 ### Training & Professional Development
-CPD accredited Elklan training and tailored professional development in SEND, behaviour and communication.
+CPD accredited Elklan training, and tailored professional development in SEND, behaviour, and communication.
 [Explore SEND Ark Services]
 
 ## What people say about SEND Ark

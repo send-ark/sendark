@@ -10,9 +10,9 @@ header:
 
 Specialist SEND, behaviour and communication consultancy.
 
-Supporting mainstream and specialist schools, alternative provision, multi-academy trusts and children’s care settings.
+Supporting mainstream and specialist schools, alternative provisions, multi-academy trusts, and children’s care settings.
 
-Working collaboratively alongside leaders, SENCOs, teachers, teaching assistants and care staff to strengthen everyday practice and build staff confidence and capacity.
+Working collaboratively alongside leaders, SENCOs, teachers, teaching assistants, and care staff to strengthen everyday practice and build staff confidence and capacity.
 
 ## How SEND Ark Can Support Your Setting
 Practical support and professional development across three interconnected areas:

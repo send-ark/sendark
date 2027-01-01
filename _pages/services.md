@@ -23,7 +23,7 @@ Each engagement begins with a conversation to understand your setting's prioriti
 
 ## SEND Consultancy & Provision Reviews
 
-Collaborative support to evaluate and strengthen SEND provision, inclusive practice and whole-setting approaches.
+Collaborative support to evaluate and strengthen SEND provision, inclusive practice, and whole-setting approaches.
 
 Support may include:
 
@@ -38,14 +38,14 @@ Supporting the implementation and review of agreed improvements
 
 ## SEND Leadership & SENCO Support
 
-Specialist advice, mentoring and practical support for SENCOs, inclusion leads and school leaders navigating the demands of SEND provision and leadership.
+Specialist advice, mentoring, and practical support for SENCOs, inclusion leads, and school leaders navigating the demands of SEND provision and leadership.
 
 Support may include:
 
 Providing SENCO mentoring, coaching and reflective supervision
 Collaborative problem-solving around complex SEND needs
 Support with Education, Health and Care needs assessment requests and annual reviews
-Reviewing and strengthening funding applications to ensure they accurately evidence individual needs, required provision and the resources necessary to deliver appropriate support
+Reviewing and strengthening funding applications to ensure they accurately evidence individual needs, required provision, and the resources necessary to deliver appropriate support
 Co-developing SEND systems and processes alongside SENCOs to strengthen everyday practice
 
 ### The focus: Strengthening leadership capacity, supporting informed decision-making, and helping SENCOs manage complex responsibilities.
@@ -57,9 +57,9 @@ Collaborative, relational approaches that seek to understand the needs underlyin
 Support may include:
 
 Observations and consultation to explore factors influencing behaviour
-Working with staff to identify strengths, needs and potential barriers
+Working with staff to identify strengths, needs, and potential barriers
 Co-producing individualised behaviour support approaches and plans
-Reviewing behaviour policies, procedures and whole-setting practice
+Reviewing behaviour policies, procedures, and whole-setting practice
 Coaching and modelling practical strategies alongside staff
 Supporting consistent, positive approaches across teams
 
@@ -71,7 +71,7 @@ Specialist consultancy and practical support to strengthen universal and targete
 
 Support may include:
 
-Reviewing communication-supportive environments and identifying barriers to communication, participation and learning
+Reviewing communication-supportive environments and identifying barriers to communication, participation, and learning
 Developing practical approaches to strengthen everyday communication and participation across education and care settings
 Coaching staff to apply and adapt communication-supportive approaches to individual needs
 Working alongside staff and Speech and Language Therapists to address barriers to implementing individual SaLT programmes and recommendations
@@ -81,7 +81,7 @@ Supporting consistent communication approaches across teams
 
 ## Training & Professional Development
 
-Bespoke training and professional development shaped around the identified needs of your setting, staff, and the children and young people you support. The focus is on developing knowledge, confidence and practical skills that can be applied and sustained in everyday practice.
+Bespoke training and professional development, shaped around the identified needs of your setting, staff, and the children and young people you support. The focus is on developing knowledge, confidence, and practical skills that can be applied and sustained in everyday practice.
 
 ### Tailored Professional Development
 
@@ -97,13 +97,13 @@ Training may be combined with consultation, coaching, or follow-up support to he
 
 ### Elklan Training
 
-As an Elklan Tutor, Andrea delivers accredited continuing professional development in speech, language and communication to develop staff knowledge, confidence and practical skills.
+As an Elklan Tutor, Andrea delivers accredited continuing professional development in speech, language, and communication to develop staff knowledge, confidence, and practical skills.
 
 Training supports staff to understand communication development and strengthen universal and targeted provision, including support for pupils receiving SEN Support and those whose needs may not require specialist SaLT intervention.
 
 It also provides staff with a secure foundation for understanding and implementing individual SaLT programmes and recommendations, in collaboration with the professionals involved.
 
-## The focus: Building staff expertise and embedding consistent, communication-supportive approaches across the setting, strengthening opportunities for children and young people to communicate, participate and access learning.
+## The focus: Building staff expertise and embedding consistent, communication-supportive approaches across the setting, strengthening opportunities for children and young people to communicate, participate, and access learning.
 
 Elklan training can be complemented by SEND Ark consultancy or coaching to support its application within your setting.
 
@@ -111,7 +111,8 @@ Elklan training can be complemented by SEND Ark consultancy or coaching to suppo
 
 Andrea is also a Team Teach Engaged Trainer, delivering positive behaviour support and de-escalation training commissioned directly through Team Teach.
 
-Team Teach training is booked through Team Teach rather than SEND Ark.                 
+Team Teach training is booked through Team Teach rather than SEND Ark. 
+
 Tesimonial: “The course was excellent in its content, which was further enhanced and made so much more impactful by Andrea and her dynamic teaching/instruction.”
 Training participant, Team Teach course delivered by Andrea
 
@@ -129,9 +130,9 @@ These are interconnected aims of SEND Ark's collaborative approach, supporting s
 
 ## What people say about SEND Ark
 
-"Andrea is a wonderful, inspiring trainer. Brilliant explanations underpinned by real-life experience and a knowledge of the classroom reality also." Primary school teacher
+"Andrea is a wonderful, inspiring trainer. Brilliant explanations underpinned by real-life experience and a knowledge of the classroom reality also." Primary School Teacher
 
-“Andrea supported me to explore how I could scaffold complex history concepts and tasks for all learners, and specifically children with special educational needs. I really valued her support in guiding me to ensure that children ‘think’, so rather than giving ‘matching games’ she encouraged me to give non-answers as well. As a new-ish teacher, I lacked confidence in this area and appreciated being able to discuss this with her.” Primary school subject leader
+“Andrea supported me to explore how I could scaffold complex history concepts and tasks for all learners, and specifically children with special educational needs. I really valued her support in guiding me to ensure that children ‘think’, so rather than giving ‘matching games’ she encouraged me to give non-answers as well. As a new-ish teacher, I lacked confidence in this area and appreciated being able to discuss this with her.” Primary School Subject Leader
 
 Let's Work Together
 

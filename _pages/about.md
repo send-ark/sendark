@@ -40,6 +40,7 @@ University of Birmingham
 - Bachelor of Education (BEd)     
 Liverpool Hope University     
 (formerly Liverpool Hope University College)
+
 ### Professional Accreditation and Memberships
 -Accredited Elklan Tutor   
 (Speech, Language & Communication Training)

@@ -128,11 +128,11 @@ Empowerment: Staff have greater ownership and agency to make informed decisions,
 
 These are interconnected aims of SEND Ark's collaborative approach, supporting staff to strengthen provision and respond effectively to the children and young people in their care.
 
-##What people say about SEND Ark
+## What people say about SEND Ark
 
-"She engaged with leaders and TAs and helped us navigate difficult consultations with the local authority." MAT Executive Principal
+"Andrea is a wonderful, inspiring trainer. Brilliant explanations underpinned by real-life experience and a knowledge of the classroom reality also." Primary School teacher
 
-“The students trusted her, felt safe around her, and most importantly felt listened to and understood.”  Learning Support Assistant
+“Andrea supported me to explore how I could scaffold complex history concepts and tasks for all learners, and specifically children with special educational needs. I really valued her support in guiding me to ensure that children ‘think’, so rather than giving ‘matching games’ she encouraged me to give non-answers as well. As a new-ish teacher I lacked confidence in this area and appreciated being able to discuss this with her.” Primary School Subject Leader
 
 Let's Work Together
 

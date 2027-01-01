@@ -42,9 +42,11 @@ Master of Education (MEd), Autism and Education, University of Birmingham
 
 Bachelor of Education, (BEd) Liverpool Hope University (formerly Liverpool Hope University College)
 
-Accredited Elklan Tutor                                (Speech, Language & Communication Training)
+Accredited Elklan Tutor   
+(Speech, Language & Communication Training)
 
-Team Teach Engaged Trainer                             (Positive Behaviour Support & De-escalation Training)
+Team Teach Engaged Trainer
+(Positive Behaviour Support & De-escalation Training)
 
 Makaton Level 4
 

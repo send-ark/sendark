@@ -33,7 +33,7 @@ I bring this experience to my work with education and children's care settings, 
 
 I believe the most effective support comes from working together, drawing on the knowledge and experience of everyone involved.
 
-I take time to understand your setting, the children and young people you support, and what's already working well. From there, we can explore priorities and develop practical approaches together.
+I take time to understand your setting, the children and young people you support, what's already working well and where challenges or barriers remain. From there, we can explore priorities and develop practical approaches together.
 
 Whether I'm providing consultancy, training, coaching, or mentoring, my focus is on strengthening provision and building staff confidence and capacity, empowering them to make informed decisions, support children and young people effectively, and sustain positive changes.
 

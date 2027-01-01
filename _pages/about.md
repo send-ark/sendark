@@ -22,7 +22,7 @@ I've spent over 30 years working in education as a teacher, adviser and trainer 
 
 Throughout my career, I've valued working alongside school leaders, SENCOs, teachers, teaching assistants, families and other professionals, bringing together different perspectives to better understand children's needs and develop practical approaches that work in everyday settings.
 
-Alongside my professional experience, growing up with my foster brother, who has Down syndrome, and living with a rare condition myself have also shaped my perspective on individual differences and inclusion.
+Alongside my professional experience, growing up with my foster brother, who has Down Syndrome, and living with a rare condition myself have also shaped my perspective on individual differences and inclusion.
 
 When I established SEND Ark, I wanted to continue working collaboratively, bringing my specialist experience together with the knowledge and strengths of those supporting children and young people every day.
 

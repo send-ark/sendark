@@ -23,13 +23,13 @@ Collaborative reviews to evaluate SEND provision, identify priorities and streng
 Specialist advice, mentoring and practical support with SEND leadership and statutory processes.
 
 ### Positive Behaviour Support
-Co-produced relational, individualised approaches to understand needs and strengthen behaviour support.
+Co-produced relational approaches to understand needs and strengthen behaviour support.
 
 ### Speech, Language & Communication Support
 Supporting staff to understand communication development and create communication-supportive environments.
 
 ### Training & Professional Development
-Accredited Elklan training and tailored professional development in SEND, behaviour and communication.
+CPD accredited Elklan training and tailored professional development in SEND, behaviour and communication.
 [Explore SEND Ark Services]
 
 ## What people say about SEND Ark
@@ -37,6 +37,7 @@ Accredited Elklan training and tailored professional development in SEND, behavi
 "She engaged with leaders and TAs and helped us navigate difficult consultations with the local authority." MAT Executive Principal
 
 “The students trusted her, felt safe around her, and most importantly felt listened to and understood.” Learning Support Assistant
+
 
 ## Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.
 

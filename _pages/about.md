@@ -16,15 +16,15 @@ last_modified_at: 2021-01-03T10:15:22-04:00
 toc: false
 ---
 
-## Experienced SEND, Behaviour & Communication Consultancy
-
 ### About Andrea
 
-I established SEND Ark to bring my experience in SEND, behaviour, and speech, language and communication into collaborative work with education and children's care settings, building on the existing knowledge and strengths of those supporting children and young people.
+I've spent over 30 years working in education as a teacher, adviser and trainer across mainstream and specialist primary and secondary schools, as well as local authority advisory services.
 
-My career spans over 30 years in education, working as a teacher, adviser and trainer across mainstream and specialist primary and secondary schools, and local authority advisory services.
+Throughout my career, I've valued working alongside school leaders, SENCOs, teachers, teaching assistants, families and other professionals, bringing together different perspectives to better understand children's needs and develop practical approaches that work in everyday settings.
 
-Throughout my career, I've worked alongside leaders, SENCOs, staff, families and other professionals to deepen understanding of individual needs and develop practical approaches that work in everyday settings.
+Alongside my professional experience, growing up with my foster brother, who has Down syndrome, and living with a rare condition myself have also shaped my perspective on individual differences and inclusion.
+
+When I established SEND Ark, I wanted to continue working collaboratively, bringing my specialist experience together with the knowledge and strengths of those supporting children and young people every day.
 
 ### How I Work
 
@@ -34,23 +34,19 @@ I take time to understand your setting, the children and young people you suppor
 
 Whether providing consultancy, training, coaching or mentoring, my focus is on strengthening provision and building staff confidence and capacity to make informed decisions and sustain positive changes.
 
-### Qualifications & Professional Experience
-Master of Education (MEd) Autism and Education      
+### Qualifications 
+- Master of Education (MEd) Autism and Education      
 University of Birmingham
-
-Bachelor of Education (BEd)     
+- Bachelor of Education (BEd)     
 Liverpool Hope University     
 (formerly Liverpool Hope University College)
-
-Accredited Elklan Tutor   
+### Professional Accreditation and Memberships
+-Accredited Elklan Tutor   
 (Speech, Language & Communication Training)
-
-Team Teach Engaged Trainer  
+-Team Teach Engaged Trainer  
 (Positive Behaviour Support & De-escalation Training)
-
-Makaton Level 4
-
-Member of the Society of Education Consultants
+-Makaton Level 4
+-Member of the Society of Education Consultants
 
 Alongside my consultancy work, I've collaborated on 
 research with Durham and Loughborough Universities and serve as                            

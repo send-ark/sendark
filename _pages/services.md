@@ -15,13 +15,13 @@ layouts_gallery:
 last_modified_at: 2021-01-03T10:15:22-04:00
 toc: false
 ---
-Specialist SEND, Behaviour & Communication Support
+## Specialist SEND, Behaviour & Communication Support
 
-SEND Ark provides flexible, specialist consultancy and training for schools, education and children's care settings. Support is shaped around your priorities, the needs of the children and young people you support, and the knowledge and experience already within your team.
+SEND Ark provides flexible, specialist consultancy and training for nurseries, childminders, schools, post-16 education providers, and children's care settings. Support is shaped around your priorities, the needs of the children and young people you support, and the knowledge and experience already within your team.
 
-Each engagement begins with a conversation to understand your setting's priorities, existing strengths and areas where additional support would be helpful. From there, we work together to agree the focus and scope of support, drawing on one or more areas of SEND Ark's expertise to develop an approach tailored to your setting.
+Each engagement begins with a conversation to understand your setting's priorities, existing strengths, and areas where additional support would be helpful. From there, we work together to agree the focus and scope of support, drawing on one or more areas of SEND Ark's expertise to develop an approach tailored to your setting.
 
-SEND Consultancy & Provision Reviews
+## SEND Consultancy & Provision Reviews
 
 Collaborative support to evaluate and strengthen SEND provision, inclusive practice and whole-setting approaches.
 
@@ -34,9 +34,9 @@ Working alongside staff to adapt curriculum planning and teaching, addressing ba
 Working alongside leaders and staff to develop practical action plans
 Supporting the implementation and review of agreed improvements
 
-The focus: Building on existing strengths to develop effective, sustainable SEND provision.
+### The focus: Building on existing strengths to develop effective, sustainable SEND provision.
 
-SEND Leadership & SENCO Support
+## SEND Leadership & SENCO Support
 
 Specialist advice, mentoring and practical support for SENCOs, inclusion leads and school leaders navigating the demands of SEND provision and leadership.
 
@@ -48,9 +48,9 @@ Support with Education, Health and Care needs assessment requests and annual rev
 Reviewing and strengthening funding applications to ensure they accurately evidence individual needs, required provision and the resources necessary to deliver appropriate support
 Co-developing SEND systems and processes alongside SENCOs to strengthen everyday practice
 
-The focus: Strengthening leadership capacity, supporting informed decision-making and helping SENCOs manage complex responsibilities.
+### The focus: Strengthening leadership capacity, supporting informed decision-making and helping SENCOs manage complex responsibilities.
 
-Positive Behaviour Support
+## Positive Behaviour Support
 
 Collaborative, relational approaches that seek to understand the needs underlying behaviour and develop appropriate, individualised support.
 
@@ -63,9 +63,9 @@ Reviewing behaviour policies, procedures and whole-setting practice
 Coaching and modelling practical strategies alongside staff
 Supporting consistent, positive approaches across teams
 
-The focus: Developing shared understanding and practical, relational approaches that support children and young people while building staff confidence.
+### The focus: Developing shared understanding and practical, relational approaches that support children and young people while building staff confidence.
 
-Speech, Language & Communication Support
+## Speech, Language & Communication Support
 
 Specialist consultancy and practical support to strengthen universal and targeted communication provision, tailored to your setting's priorities, existing practice and the individual needs of children and young people.
 
@@ -77,13 +77,13 @@ Coaching staff to apply and adapt communication-supportive approaches to individ
 Working alongside staff and Speech and Language Therapists to address barriers to implementing individual SaLT programmes and recommendations
 Supporting consistent communication approaches across teams
 
-The focus: Strengthening everyday communication provision and helping staff apply specialist advice effectively, while recognising the distinct expertise and role of Speech and Language Therapists.
+### The focus: Strengthening everyday communication provision and helping staff apply specialist advice effectively, while recognising the distinct expertise and role of Speech and Language Therapists.
 
-Training & Professional Development
+## Training & Professional Development
 
 Bespoke training and professional development shaped around the identified needs of your setting, staff, and the children and young people you support. The focus is on developing knowledge, confidence and practical skills that can be applied and sustained in everyday practice.
 
-Tailored Professional Development
+### Tailored Professional Development
 
 Training can be developed around your setting's priorities, including:
 
@@ -95,7 +95,7 @@ Developing consistent approaches across staff teams
 
 Training may be combined with consultation, coaching or follow-up support to help embed learning.
 
-Elklan Training
+### Elklan Training
 
 As an Elklan Tutor, Andrea delivers accredited continuing professional development in speech, language and communication to develop staff knowledge, confidence and practical skills.
 
@@ -103,11 +103,11 @@ Training supports staff to understand communication development and strengthen u
 
 It also provides staff with a secure foundation for understanding and implementing individual SaLT programmes and recommendations, in collaboration with the professionals involved.
 
-The focus: Building staff expertise and embedding consistent, communication-supportive approaches across the setting, strengthening opportunities for children and young people to communicate, participate and access learning.
+## The focus: Building staff expertise and embedding consistent, communication-supportive approaches across the setting, strengthening opportunities for children and young people to communicate, participate and access learning.
 
 Elklan training can be complemented by SEND Ark consultancy or coaching to support its application within your setting.
 
-Team Teach Training
+### Team Teach Training
 
 Andrea is also a Team Teach Engaged Trainer, delivering positive behaviour support and de-escalation training commissioned directly through Team Teach.
 
@@ -116,15 +116,15 @@ Tesimonial: “The course was excellent in its content, which was further enhanc
 
 Training participant, Team Teach course delivered by Andrea
 
-Find Out About Team Teach Training
+## Find Out About Team Teach Training
 
-Building Confidence, Capacity & Empowerment
+## Building Confidence, Capacity & Empowerment
 
 Across all SEND Ark services, the emphasis is on working alongside staff to strengthen their existing expertise and develop approaches they can confidently use and sustain.
 
-Confidence: Staff feel assured in their knowledge, professional judgement and everyday practice
-Capacity: Staff and settings develop the skills, knowledge and resources to respond effectively to individual needs
-Empowerment: Staff have greater ownership and agency to make informed decisions, develop approaches and sustain them
+Confidence: Staff feel assured in their knowledge, professional judgement, and everyday practice
+Capacity: Staff and settings develop the skills, knowledge, and resources to respond effectively to individual needs
+Empowerment: Staff have greater ownership and agency to make informed decisions, develop approaches, and sustain them
 
 These are interconnected aims of SEND Ark's collaborative approach, supporting staff to strengthen provision and respond effectively to the children and young people in their care.
 

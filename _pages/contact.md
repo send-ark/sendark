@@ -20,7 +20,7 @@ toc: false
 
 I'd welcome the opportunity to hear about your setting's priorities and explore how SEND Ark could support you.
 
-Email: [admin@send-ark.co.uk] (mailto:admin@send-ark.co.uk)
+Email: [admin@send-ark.co.uk] (mailto:admin@send-ark.co.uk) <!-- make this a clickable link -->
 
 
 Please avoid sharing identifiable information about children or young people in your initial enquiry.

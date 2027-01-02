@@ -43,10 +43,9 @@ Learning Support Assistant
 
 **Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.**
 
-<!-- make get in touch link to contact page [Get in Touch] [admin@send-ark.co.uk] put following in footer: SEND Ark Ltd
-Independent SEND, Behaviour & Communication Consultancy Company No. 14603325 Registered Address: C/O Xtract Accounting Limited,
+<!-- make get in touch link to contact page [Get in Touch] [admin@send-ark.co.uk] --> 
+<!-- put following in footer: SEND Ark Ltd Independent SEND, Behaviour & Communication Consultancy   Company No. 14603325 Registered Address: C/O Xtract Accounting Limited,
 The Terrace, Grantham Street, Lincoln, Lincolnshire,LN2 1BD
 [Contact] | [Privacy Policy]
-© SEND Ark Ltd
-[Contact] | [Privacy Policy]
 © SEND Ark Ltd -->
+<!-- In side-bar include logo for Society of Education Consultants -->

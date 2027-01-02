@@ -13,28 +13,22 @@ Supporting mainstream and specialist schools, alternative provisions, multi-acad
 
 Working collaboratively alongside leaders, SENCOs, teachers, teaching assistants, and care staff to strengthen everyday practice and build staff confidence and capacity.
 
-## How SEND Ark Can Support Your Setting
-Practical support and professional development across interconnected areas:
+Providing practical support and professional development across interconnected areas:
 
-### SEND Consultancy & Provision Reviews
-
+**SEND Consultancy & Provision Reviews:**
 Collaborative reviews to evaluate SEND provision, identify priorities and strengthen inclusive practice.
 
-### SEND Leadership & SENCO Support
-
+**SEND Leadership & SENCO Support;**
 Specialist advice, mentoring and practical assistance with SEND leadership, statutory processes and developing effective systems.
 
 
-### Positive Behaviour Support
-
+**Positive Behaviour Support;**
 Co-produced, relational approaches to understand individual needs and develop positive, consistent behaviour support.
 
-### Speech, Language & Communication Support
-
+**Speech, Language & Communication Support;**
 Strengthening everyday communication provision and helping staff develop and embed approaches that respond to individual needs.
 
-### Training & Professional Development
-
+**Training & Professional Development;**
 Tailored SEND, and Behaviour training and accredited Elklan programmes to develop staff knowledge, confidence and practical skills.
 
 <!-- [Explore SEND Ark Services][Link to SEND Ark Servicespage ]-->

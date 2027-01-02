@@ -16,7 +16,7 @@ last_modified_at: 2021-01-03T10:15:22-04:00
 toc: false
 ---
 
-### About Andrea
+## About Andrea
 
 I've spent over 30 years working in education as a teacher, adviser and trainer across mainstream and specialist primary and secondary schools, as well as local authority advisory services.
 
@@ -26,7 +26,7 @@ Alongside my professional experience, growing up with my foster brother, who has
 
 When I established SEND Ark, I wanted to continue working collaboratively, bringing my specialist experience together with the knowledge and strengths of those supporting children and young people every day.
 
-### How I Work
+## How I Work
 
 I believe the most effective support for children and young people comes from working together, drawing on the knowledge and experience of everyone involved.
 
@@ -34,24 +34,29 @@ I take time to understand your setting, the children and young people you suppor
 
 Whether providing consultancy, training, coaching or mentoring, my focus is on strengthening provision and building staff confidence and capacity to make informed decisions and sustain positive changes.
 
-### Qualifications 
-Master of Education (MEd) Autism and Education      
+## Qualifications 
+### Master of Education (MEd) Autism and Education      
 University of Birmingham
-Bachelor of Education (BEd)     
+### Bachelor of Education (BEd)     
 Liverpool Hope University     
 (formerly Liverpool Hope University College)
-Makaton Level 4
+### Makaton Level 4
 
-### Professional Accreditation and Memberships
-Elklan Tutor (CPD Accredited Speech, Language & Communication Training)                                        
-Team Teach Engaged Trainer (CPD Accredited Positive Behaviour Support & De-escalation Training)                           
-Member of the Society of Education Consultants
 
+## Professional Accreditation and Memberships
+### Elklan Tutor                               
+(CPD Accredited Speech, Language & Communication Training)                                        
+### Team Teach Engaged Trainer                 
+(CPD Accredited Positive Behaviour Support & De-escalation Training)                                  
+### Member of the Society of Education Consultants
+
+
+## Research Collaborations and Voluntary Sector Work
 Alongside my consultancy work, I've collaborated on 
 research with Durham and Loughborough Universities and serve as                            
 a trustee of the Noonan Syndrome Association UK.
 
-### Let's Work Together
+## Let's Work Together
 
 Whether you're looking for support with a particular issue or longer-term collaborative work, I'd welcome the opportunity to discuss your setting's priorities and how SEND Ark could help.
 

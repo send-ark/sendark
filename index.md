@@ -24,7 +24,6 @@ Collaborative reviews to evaluate SEND provision, identify priorities and streng
 
 Specialist advice, mentoring and practical assistance with SEND leadership, statutory processes and developing effective systems.
 
-Positive Behaviour Support
 
 ### Positive Behaviour Support
 

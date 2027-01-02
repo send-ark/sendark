@@ -9,7 +9,7 @@ header:
 ---
 
 
-SEND Ark provides practical support and professional development across a range of interconnected areas. Supporting mainstream and specialist schools, alternative provisions, multi-academy trusts, and children’s care settings.
+SEND Ark provides practical support and professional development across a range of interconnected areas. Working with mainstream and specialist schools, alternative provisions, multi-academy trusts, and children’s care settings.
 
 Working collaboratively alongside education and care staff to strengthen everyday practice and build staff confidence and capacity.
 

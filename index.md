@@ -16,19 +16,40 @@ Working collaboratively alongside leaders, SENCOs, teachers, teaching assistants
 ## How SEND Ark Can Support Your Setting
 Practical support and professional development across three interconnected areas:
 
-- SEND & Inclusion
-- Behaviour Support
-- Speech, Language & Communication
+- ### SEND & Inclusion Consultancy & Provision Reviews
+  Collaborative reviews to evaluate SEND provision, identify priorities and strengthen inclusive practice.
+### SEND Leadership & SENCO Support
 
-[Explore SEND Ark Services]
+Specialist advice, mentoring and practical assistance with SEND leadership, statutory processes and developing effective systems.
+
+### Positive Behaviour Support
+
+Co-produced, relational approaches to understand individual needs and develop positive, consistent behaviour support.
+
+### Speech, Language & Communication Support
+
+Strengthening everyday communication provision and helping staff develop and embed approaches that respond to individual needs.
+
+### Training & Professional Development
+
+Tailored SEND, and Behaviour training and accredited Elklan programmes to develop staff knowledge, confidence and practical skills.
+
+<!-- [Explore SEND Ark Services][Link to SEND Ark Servicespage ]-->
 
 ## What people say about SEND Ark
 
-"She engaged with leaders and TAs and helped us navigate difficult consultations with the local authority." MAT Executive Principal
+"She engaged with leaders and TAs and helped us navigate difficult consultations with the local authority." 
+MAT Executive Principal
 
 “The students trusted her, felt safe around her, and most importantly felt listened to and understood.” Learning Support Assistant
-
+Learning Support Assistant
 
 ## Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.
 
-[Get in Touch] [admin@send-ark.co.uk]
+<!-- make get in touch link to contact page [Get in Touch] [admin@send-ark.co.uk] put following in footer: SEND Ark Ltd
+Independent SEND, Behaviour & Communication Consultancy Company No. 14603325 Registered Address: C/O Xtract Accounting Limited,
+The Terrace, Grantham Street, Lincoln, Lincolnshire,LN2 1BD
+[Contact] | [Privacy Policy]
+© SEND Ark Ltd
+[Contact] | [Privacy Policy]
+© SEND Ark Ltd

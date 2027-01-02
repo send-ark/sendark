@@ -21,6 +21,14 @@ SEND Ark provides flexible, specialist consultancy and training for nurseries, c
 
 Each engagement begins with a conversation to understand your setting's priorities, existing strengths, and areas where additional support would be helpful. From there, we work together to agree the focus and scope of support, drawing on one or more areas of SEND Ark's expertise to develop an approach tailored to your setting. My aim is to work alongside staff to strengthen provision, build confidence and capacity, and develop approaches they can take ownership of and sustain in everyday practice.
 
+## Explore SEND Ark Services
+
+- [SEND Consultancy & Provision Reviews](#send-consultancy--provision-reviews)
+- [SEND Leadership & SENCO Support](#send-leadership--senco-support)
+- [Positive Behaviour Support](#positive-behaviour-support)
+- [Speech, Language & Communication Support](#speech-language--communication-support)
+- [Training & Professional Development](#training--professional-development)
+
 ## SEND Consultancy & Provision Reviews
 
 Collaborative support to evaluate and strengthen SEND provision, inclusive practice, and whole-setting approaches.

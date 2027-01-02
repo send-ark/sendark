@@ -51,7 +51,7 @@ Liverpool Hope University
 ### Member of the Society of Education Consultants
 
 
-## Research Collaborations & Voluntary Sector Work
+## Research & Voluntary Sector Work
 Alongside my consultancy work, I've collaborated on 
 research with Durham and Loughborough Universities and serve as                            
 a trustee of the Noonan Syndrome Association UK.

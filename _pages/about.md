@@ -44,7 +44,7 @@ Liverpool Hope University
 
 
 ## Professional Accreditation & Memberships
-### Elklan Tutor                               
+### Elklan Tutor <!--insert Elklan, TT, Ed cons logos -->                             
 (CPD Accredited Speech, Language & Communication Training)                                        
 ### Team Teach Engaged Trainer                 
 (CPD Accredited Positive Behaviour Support & De-escalation Training)                                  

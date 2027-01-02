@@ -35,19 +35,19 @@ I take time to understand your setting, the children and young people you suppor
 Whether providing consultancy, training, coaching or mentoring, my focus is on strengthening provision and building staff confidence and capacity to make informed decisions and sustain positive changes.
 
 ### Qualifications 
-- Master of Education (MEd) Autism and Education      
+Master of Education (MEd) Autism and Education      
 University of Birmingham
-- Bachelor of Education (BEd)     
+Bachelor of Education (BEd)     
 Liverpool Hope University     
 (formerly Liverpool Hope University College)
+Makaton Level 4
 
 ### Professional Accreditation and Memberships
--Accredited Elklan Tutor   
+Accredited Elklan Tutor   
 (Speech, Language & Communication Training)
--Team Teach Engaged Trainer  
+Team Teach Engaged Trainer  
 (Positive Behaviour Support & De-escalation Training)
--Makaton Level 4
--Member of the Society of Education Consultants
+Member of the Society of Education Consultants
 
 Alongside my consultancy work, I've collaborated on 
 research with Durham and Loughborough Universities and serve as                            

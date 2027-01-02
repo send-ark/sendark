@@ -15,10 +15,10 @@ Collaborating with education and care staff to strengthen everyday practice and 
 
 ## Services offered
 
-- SEND Consultancy & Provision Reviews:
+**SEND Consultancy & Provision Reviews:**
 Collaborative reviews to evaluate SEND provision, identify priorities and strengthen inclusive practice.
 
-- SEND Leadership & SENCO Support:
+**SEND Leadership & SENCO Support:**
 Specialist advice, mentoring and practical assistance with SEND leadership, statutory processes and developing effective systems.
 
 

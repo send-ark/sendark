@@ -28,6 +28,11 @@ Each engagement begins with a conversation to understand your setting's prioriti
 - [Positive Behaviour Support](#positive-behaviour-support)
 - [Speech, Language & Communication Support](#speech-language--communication-support)
 - [Training & Professional Development](#training--professional-development)
+- [Tailored Professional Development](#tailored-professional-development)
+- [Elklan Training](#elklan-training)
+- [Team Teach Training](#team-teach-training)
+- [What People Say About SEND Ark](#what-people-say-about-send-ark)
+
 
 ## SEND Consultancy & Provision Reviews
 

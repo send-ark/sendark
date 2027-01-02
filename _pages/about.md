@@ -44,12 +44,9 @@ Makaton Level 4
 
 ### Professional Accreditation and Memberships
 Accredited Elklan Tutor   
-(Speech, Language & Communication Training)
-
+(Speech, Language & Communication Training)                                        
 Team Teach Engaged Trainer  
-(Positive Behaviour Support & De-escalation Training)
-
-
+(Positive Behaviour Support & De-escalation Training)                           
 Member of the Society of Education Consultants
 
 Alongside my consultancy work, I've collaborated on 

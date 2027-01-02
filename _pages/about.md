@@ -43,7 +43,7 @@ Liverpool Hope University
 ### Makaton Level 4
 
 
-## Professional Accreditation and Memberships
+## Professional Accreditation & Memberships
 ### Elklan Tutor                               
 (CPD Accredited Speech, Language & Communication Training)                                        
 ### Team Teach Engaged Trainer                 
@@ -51,7 +51,7 @@ Liverpool Hope University
 ### Member of the Society of Education Consultants
 
 
-## Research Collaborations and Voluntary Sector Work
+## Research Collaborations & Voluntary Sector Work
 Alongside my consultancy work, I've collaborated on 
 research with Durham and Loughborough Universities and serve as                            
 a trustee of the Noonan Syndrome Association UK.
@@ -60,4 +60,4 @@ a trustee of the Noonan Syndrome Association UK.
 
 Whether you're looking for support with a particular issue or longer-term collaborative work, I'd welcome the opportunity to discuss your setting's priorities and how SEND Ark could help.
 
-[Get in Touch] [admin@send-ark.co.uk]
+<!-- [Get in Touch] [admin@send-ark.co.uk] -->

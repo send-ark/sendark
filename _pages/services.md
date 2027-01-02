@@ -138,6 +138,6 @@ These are interconnected aims of SEND Ark's collaborative approach, supporting s
 
 Whether you're looking for focused support with a particular issue or longer-term collaborative work, I'd welcome the opportunity to discuss your priorities and how I could help.
 
-[Get in Touch] [admin@send-ark.co.uk]
+[Get in Touch] [admin@send-ark.co.uk] <!-- Make this a clickable click -->
 
 

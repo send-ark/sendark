@@ -16,11 +16,11 @@ last_modified_at: 2021-01-03T10:15:22-04:00
 toc: false
 ---
 
-## About Andrea <!--romove this but change title to About Andrea -->
+## About Andrea <!--remove this but change title to About Andrea -->
 
 I've spent over 30 years working in education as a teacher, adviser and trainer across mainstream and specialist primary and secondary schools, as well as local authority advisory services.
 
-Throughout my career, I've valued working alongside school leaders, SENCOs, teachers, teaching assistants, families and other professionals, bringing together different perspectives to better understand children's needs and develop practical approaches that work in everyday settings.
+Throughout my career, I’ve valued working alongside school leaders, SENCOs, teachers, teaching assistants, families and other professionals. Bringing together different perspectives helps us better understand children’s needs and develop practical approaches that work in everyday settings.
 
 Alongside my professional experience, growing up with my foster brother, who has Down Syndrome, and living with a rare condition myself have also shaped my perspective on individual differences and inclusion.
 

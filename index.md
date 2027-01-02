@@ -9,26 +9,26 @@ header:
 ---
 
 
-Supporting mainstream and specialist schools, alternative provisions, multi-academy trusts, and children’s care settings.
+SEND Ark provides practical support and professional development across a range of interconnected areas. Supporting mainstream and specialist schools, alternative provisions, multi-academy trusts, and children’s care settings.
 
-Working collaboratively alongside leaders, SENCOs, teachers, teaching assistants, and care staff to strengthen everyday practice and build staff confidence and capacity.
+Working collaboratively alongside education and care staff to strengthen everyday practice and build staff confidence and capacity.
 
-## SEND Ark can provide practical support and professional development across the following interconnected areas:
+## Services offered
 
 **SEND Consultancy & Provision Reviews:**
 Collaborative reviews to evaluate SEND provision, identify priorities and strengthen inclusive practice.
 
-**SEND Leadership & SENCO Support;**
+**SEND Leadership & SENCO Support:**
 Specialist advice, mentoring and practical assistance with SEND leadership, statutory processes and developing effective systems.
 
 
-**Positive Behaviour Support;**
+**Positive Behaviour Support:**
 Co-produced, relational approaches to understand individual needs and develop positive, consistent behaviour support.
 
-**Speech, Language & Communication Support;**
+**Speech, Language & Communication Support:**
 Strengthening everyday communication provision and helping staff develop and embed approaches that respond to individual needs.
 
-**Training & Professional Development;**
+**Training & Professional Development:**
 Tailored SEND, and Behaviour training and accredited Elklan programmes to develop staff knowledge, confidence and practical skills.
 
 <!-- [Explore SEND Ark Services][Link to SEND Ark Servicespage ]-->
@@ -41,7 +41,7 @@ MAT Executive Principal
 “The students trusted her, felt safe around her, and most importantly felt listened to and understood.” Learning Support Assistant
 Learning Support Assistant
 
-## Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.
+**Contact Andrea to discuss your priorities and explore how SEND Ark can support your setting.**
 
 <!-- make get in touch link to contact page [Get in Touch] [admin@send-ark.co.uk] put following in footer: SEND Ark Ltd
 Independent SEND, Behaviour & Communication Consultancy Company No. 14603325 Registered Address: C/O Xtract Accounting Limited,

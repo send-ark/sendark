@@ -118,16 +118,6 @@ Training participant, Team Teach course delivered by Andrea
 
 **Find Out About Team Teach Training**
 
-## Building Confidence, Capacity & Empowerment
-
-Across all SEND Ark services, the emphasis is on working alongside staff to strengthen their existing expertise and develop approaches that they can confidently use and sustain.
-
-- Confidence: Staff feel assured in their knowledge, professional judgement, and everyday practice
-- Capacity: Staff and settings develop the skills, knowledge, and resources to respond effectively to individual needs
-- Empowerment: Staff have greater ownership and agency to make informed decisions, develop approaches, and sustain them
-
-These are interconnected aims of SEND Ark's collaborative approach, supporting staff to strengthen provision and respond effectively to the children and young people in their care.
-
 ## What people say about SEND Ark
 
 "Andrea is a wonderful, inspiring trainer. Brilliant explanations underpinned by real-life experience and a knowledge of the classroom reality also." Primary School Teacher

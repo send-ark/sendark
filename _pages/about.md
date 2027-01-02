@@ -52,7 +52,7 @@ Delivering CPD accredited positive behaviour support and de-escalation training 
 **Member of the Society of Education Consultants**
 
 
-## Research & Voluntary Sector Work <br>
+## Research & Voluntary Sector Work 
 Alongside my consultancy work, I've collaborated on 
 research with Durham and Loughborough Universities and serve as                            
 a trustee of the Noonan Syndrome Association UK.

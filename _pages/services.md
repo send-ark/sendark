@@ -19,7 +19,7 @@ toc: false
 
 SEND Ark provides flexible, specialist consultancy and training for nurseries, childminders, schools, post-16 education providers, and children's care settings. Support is shaped around your priorities, the needs of the children and young people you support, and the knowledge and experience already within your team.
 
-Each engagement begins with a conversation to understand your setting's priorities, existing strengths, and areas where additional support would be helpful. From there, we work together to agree the focus and scope of support, drawing on one or more areas of SEND Ark's expertise to develop an approach tailored to your setting.
+Each engagement begins with a conversation to understand your setting's priorities, existing strengths, and areas where additional support would be helpful. From there, we work together to agree the focus and scope of support, drawing on one or more areas of SEND Ark's expertise to develop an approach tailored to your setting. My aim is to work alongside staff to strengthen provision, build confidence and capacity, and develop approaches they can take ownership of and sustain in everyday practice.
 
 ## SEND Consultancy & Provision Reviews
 
